@@ -1,0 +1,9 @@
+# Exclude stylesheets, static HTML, and build artifacts from GitHub language detection
+*.css linguist-vendored
+*.scss linguist-vendored
+*.sass linguist-vendored
+*.html linguist-vendored
+dist/** linguist-vendored
+out/** linguist-vendored
+.next/** linguist-vendored
+public/** linguist-vendored
